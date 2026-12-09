@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.booth-data/
+printed_outputs/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
