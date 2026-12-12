@@ -7,6 +7,7 @@ import { BoothHeader } from "@/components/BoothHeader";
 import { CameraBooth, CollabCaptureConfig } from "@/components/CameraBooth";
 import { CollabShareWaiting } from "@/components/CollabShareWaiting";
 import { GalleryUploader } from "@/components/GalleryUploader";
+import { JoinCollabPanel } from "@/components/JoinCollabPanel";
 import { StripDispenserReveal } from "@/components/StripDispenserReveal";
 import { stitchHalfFrames } from "@/lib/stripRenderer";
 import { CollabSessionData, LookId, PhotoFrameItem, SplitHalf } from "@/lib/types";
@@ -397,6 +398,9 @@ export default function GuestBoothPage({
                   </button>
                 </div>
               </div>
+
+              {/* Join a Friend's Existing Split-Frame Invite */}
+              <JoinCollabPanel />
             </div>
 
             {/* Right: Decorative Strip Sample Preview */}

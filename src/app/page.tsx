@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { Camera, QrCode, Sparkles } from "lucide-react";
 import { BoothHeader } from "@/components/BoothHeader";
 import { BoothIllustration } from "@/components/BoothIllustration";
+import { JoinCollabPanel } from "@/components/JoinCollabPanel";
 
 export default function HomePage() {
   const router = useRouter();
@@ -101,6 +102,9 @@ export default function HomePage() {
                 TRY BOOTH NOW
               </button>
             </div>
+
+            {/* Join a Friend's Split Frame */}
+            <JoinCollabPanel className="max-w-md" />
           </div>
 
           {/* Right: Retro Booth Cabinet Graphic */}
